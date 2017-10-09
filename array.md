@@ -1,0 +1,10 @@
+### splice从数组中截取改变数组
+### slice从数组中截取但不改变原数组
+###  join把数组拼接成字符串
+###  forEach(function(item,index,arr){}) 帮助函数没有返回值
+###  map(function(item,index,arr){})帮助函数没有返回值
+###  sort(function(a,b){return a>b})
+###  filter(function(item,index,arr){})筛选符合条件的数组数组
+###  indexOf()返回当前项的索引 没有返回-1
+###  reduce(function(pres,cur,index,arr){})循环索引0之后的每一项 第一个参数是上次返回结果默认0项为初始返回 如累加累乘累减
+###  find(function(item,index,arr){})找到符合条件的就停止
