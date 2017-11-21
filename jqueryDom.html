@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>jqDOM操作</title>
+  <script src="./jquery-3.2.1.min.js"></script>
+  <style media="screen">
+    .test {
+      color: red;
+    }
+    .test2 {
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <span>你好！！！！</span>
+  <p>I would like to say: </p>
+  <div>div</div>
+  <i>前面添加</i>
+  <b>把b添加到i中</b>
+</body>
+<script type="text/javascript">
+  // $('p').append('<b>Hello</b>')
+  // $('p').append('你好')
+  // $('span').appendTo('div').addClass('test').addClass('test2')
+  // $('p').appendTo('div').addClass('test').end().addClass('test2')
+  // $('div').prepend($('i'))
+  // $('i').prependTo('div')
+  // $('p').after($('span'))
+  // $('div').before($('b'))
+  $('div').insertAfter($('b'))
+  $('div').insertBefore($('span'))
+</script>
+</html>
