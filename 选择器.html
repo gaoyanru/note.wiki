@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <style media="screen">
+    a[href] {
+      color: red
+    }
+    a[href][title="1"] {
+      color: yellow
+    }
+    div[class="name"] {
+      font-size: 20px
+    }
+    div[class~="warning"] {
+      color: red
+    }
+    img[src|="./imgs/fin"] {
+      border: 2px solid red
+    }
+    img[src*="fin-1"] {
+      border: 2px solid green
+    }
+    p > a[href] {
+      color: blue
+    }
+    h1 + p {
+      font-size: 20px;
+      color: blue;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <a href="" title="1">属性选择器</a>
+  <a href="" title="2">属性选择器</a>
+  <div class="name">属性选择器 全部匹配</div>
+  <div class="name warning">属性选择器 部分匹配</div>
+
+  <img src="./imgs/fin-1.png" alt="">
+  <img src="./imgs/fin-2.png" alt="">
+
+  <p><a href="">子元素选择器</a></p>
+
+  <h1>title</h1>
+  <p>紧挨h1后面的p 必须紧挨着 相邻兄弟选择器</p>
+  <p>紧挨h1后面的p 必须紧挨着 相邻兄弟选择器</p>
+  <a href="">链接</a>
+</body>
+</html>
