@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <style media="screen">
+    .test { color: red }
+    .point { display: block; width: 10px; height: 10px; background-color: red}
+  </style>
+  <script type="text/javascript" src="./jquery-3.2.1.min.js"></script>
+</head>
+<body>
+<div id="app">测试append方法像匹配的元素内容后面追加内容</div>
+<div class="app-to">内容添加到此处</div><div class="app-to"></div>
+<div class="pre-pend">内容前面添加</div>
+<div class="prepend-to">把内容追加到此处最前面</div><p class="test">把我添加到别处</p>
+<div class="after">之后添加</div>
+<div class="before">之前添加</div>
+<p class="insert-after test">InsertAfter把A插入到B之后</p>
+<p class="insert-before test">InsertAfter把A插入到B之前</p>
+<span>需要替换的</span><span>需要替换的</span>
+<b>需要替换的</b><b>需要替换的</b>
+<p class="empty"><i>删除</i><i>删除</i></p>
+<div class="remove"><p class="hellow">Hello</p><p>hi</p></div>
+<button type="button" name="button">按钮</button>
+</body>
+<script type="text/javascript">
+  $('#app').append('<b>追加的内容</b>')
+  $('<p>').appendTo('.app-to')
+  $('.pre-pend').prepend('<b>被添加到前面的</b>')
+  $('.test').prependTo('.prepend-to')
+  $('.after').after('<a href="">链接</a>')
+  $('.before').before('<span class="point"></span>')
+  $('.insert-after').insertAfter('.after')
+  $('.insert-before').insertBefore('.before')
+  $('span').replaceWith('<b class="test">去替换别人的</b>')
+  $('<i>替换别人的</i>').replaceAll('b')
+  $('.empty').empty()
+  $('.hellow').remove()
+  $('button').click(function() {
+    $(this).clone(true).insertBefore('#app')
+  }) // 创建一个按钮，他可以复制自己，并且他的副本也有同样功能。
+  $('button').clone().insertAfter('#app')
+</script>
+</html>
